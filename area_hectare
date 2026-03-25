@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main() {
+    float area, hec;
+    printf("Digite o valor em área: ");
+    scanf("%f", &area);
+    hec = area * 0.0001;
+    printf("O valor em hectares é: %.2f", hec);
+    return 0;
+}
